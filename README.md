@@ -15,7 +15,7 @@
   * `全部合併的文件報告.pdf`
   * `CRISP-DM 流程.pdf`
   * `ChatGPT 小對話過程.pdf`
-  * `NotebookLM.pdf`
+  * [NotebookLM 線上筆記](https://notebooklm.google.com/notebook/21d09e99-7203-43c8-abfe-e0a1cd8dfb50) (備份: `NotebookLM.pdf`)
   * `網路上主流或較優解法之比較與說明.pdf`
 
 * **視覺化圖表**:
